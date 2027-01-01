@@ -1,0 +1,7 @@
+THE NEXT CHAPTER — INSTALLABLE STARTER
+1. Export a backup from version 3 before switching.
+2. Publish the files in this folder to an HTTPS static host (e.g. GitHub Pages). Never upload your personal backup or private credentials. The source itself contains default planner content; review before public hosting.
+3. Open the hosted URL in Android Chrome and choose Install app or Add to Home screen. On desktop Chrome use the install option if offered. Restore your version 3 backup.
+4. Optional cloud: create a Firebase project on the no-cost Spark plan, register a web app, enable Google sign-in in Authentication, authorize your hosted domain, and create a Firestore database. In firestore.rules replace the placeholder with your own Google email and publish those rules in the Firebase console BEFORE uploading any data. Never use test-mode rules. Paste the web app configuration JSON into Cloud account & sync. Sign in, upload on one device and restore on the other. Export backups before replacing data. This is manual synchronization, not automatic merge; last upload replaces the cloud snapshot. Sign-out does not erase local data. Firebase document size and free quotas apply.
+5. AI: the app opens ChatGPT separately. Built-in AI, Gmail and Calendar OAuth and automatic briefing import are not implemented. Do not put API keys in frontend code.
+This starter has not been deployed or end-to-end tested. Hosting and Firebase account setup require your action. No paid service is enabled by this package.
